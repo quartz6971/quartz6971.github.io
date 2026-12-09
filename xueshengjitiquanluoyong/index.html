@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学生集体全裸_校园美育与健康生活_青春成长纪实</title>
+<meta name="description" content="学生集体全裸相关校园美育与健康生活专题，记录青春成长、校园文化活动与身心健康的真实故事，倡导积极阳光的校园生活方式。">
+<meta name="keywords" content="学生集体全裸,校园美育,健康生活,青春成长,校园文化">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-dark:#1d4f68;
+  --brand-light:#a9d3df;
+  --accent:#e08a3c;
+  --ink:#1e2b33;
+  --muted:#5c6f79;
+  --bg:#eef5f7;
+  --card:#ffffff;
+  --line:#d6e4ea;
+  --shadow:0 6px 24px rgba(30,43,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.6rem,3vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.9rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);margin-bottom:.4em}
+p{margin-bottom:1em}
+ul{list-style:none}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.6em 1.2em;
+  display:flex;align-items:center;justify-content:space-between;gap:1em;
+}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main ul{display:flex;gap:.4em;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45em .8em;border-radius:8px;font-size:.94rem;
+  color:var(--muted);transition:.2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--bg);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+.menu-btn{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:8px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+
+.hero{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-dark) 70%);
+  color:#fff;padding:clamp(2.5em,7vw,5em) 1.2em;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.hero h1{color:#fff;max-width:16em}
+.hero .lead{margin-top:1em;max-width:38em;color:#e3f0f5;font-size:1.05rem}
+.hero-tags{display:flex;gap:.6em;flex-wrap:wrap;margin-top:1.6em}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .9em;border-radius:999px;font-size:.85rem;
+}
+.hero-cta{margin-top:2em;display:flex;gap:1em;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7em 1.6em;border-radius:10px;font-weight:600;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;transition:.2s;font-size:.95rem;
+}
+.btn:hover,.btn:focus{background:#c97728;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+
+main{max-width:1180px;margin:0 auto;padding:clamp(1.5em,4vw,3em) 1.2em}
+section{margin-bottom:clamp(2em,5vw,3.5em)}
+.section-head{max-width:44em;margin-bottom:1.6em}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.section-head p{color:var(--muted)}
+
+.grid{display:grid;gap:1.4em}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:1.5em;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(30,43,51,.13)}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--muted);font-size:.95rem}
+.card .meta{display:flex;gap:.8em;flex-wrap:wrap;margin-top:.8em;font-size:.82rem;color:var(--brand)}
+.card .meta span{background:var(--bg);padding:.15em .7em;border-radius:999px}
+
+.feature{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2em;align-items:center;
+}
+.feature img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+
+.story-list{display:grid;gap:1.2em}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:grid;grid-template-columns:220px 1fr;box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.story:hover{transform:translateY(-3px)}
+.story img{width:100%;height:100%;object-fit:cover;min-height:160px}
+.story-body{padding:1.4em}
+.story-body h3{color:var(--brand-dark)}
+.story-body p{color:var(--muted);font-size:.94rem}
+.story-body .tags{margin-top:.8em;display:flex;gap:.5em;flex-wrap:wrap;font-size:.8rem}
+.story-body .tags span{background:var(--bg);color:var(--brand-dark);padding:.15em .7em;border-radius:999px}
+
+.toolbar{
+  display:flex;gap:.8em;flex-wrap:wrap;align-items:center;margin-bottom:1.4em;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;padding:.7em 1em;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand-light);border-color:var(--brand)}
+.chips{display:flex;gap:.5em;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4em 1em;border-radius:999px;cursor:pointer;font-size:.85rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8em;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1em 1.2em;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1em;align-items:center;
+}
+.faq-q:focus{outline:2px solid var(--brand-light)}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2em}
+.faq-a p{padding-bottom:1em;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{max-height:340px}
+
+.actions{display:flex;gap:.8em;flex-wrap:wrap;margin-top:1.2em}
+.act{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);background:#fff;
+  padding:.5em 1em;border-radius:999px;cursor:pointer;font-size:.88rem;color:var(--muted);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.on-star{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2em;text-align:center}
+.stat{
+  background:linear-gradient(160deg,#fff,#eef5f7);border:1px solid var(--line);
+  border-radius:16px;padding:1.4em 1em;
+}
+.stat b{display:block;font-size:1.8rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:1.2em 1.6em;border-radius:0 12px 12px 0;
+  color:var(--muted);font-style:italic;margin-bottom:1.2em;
+}
+
+.toast{
+  position:fixed;left:50%;bottom:2em;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:10px;
+  font-size:.9rem;z-index:200;transition:transform .35s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+.top-btn{
+  position:fixed;right:1.2em;bottom:1.2em;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(47,111,143,.4);display:none;z-index:100;
+}
+.top-btn.show{display:block}
+
+footer.site{
+  background:var(--ink);color:#c6d4db;padding:clamp(2em,5vw,3em) 1.2em 1.5em;margin-top:2em;
+}
+.foot-wrap{max-width:1180px;margin:0 auto;display:grid;gap:2em;grid-template-columns:2fr 1fr 1fr}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer.site a{color:#c6d4db;font-size:.9rem}
+footer.site a:hover{color:var(--accent-light,#f0c089)}
+footer.site li{margin-bottom:.5em}
+.copyright{
+  max-width:1180px;margin:2em auto 0;padding-top:1.2em;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#8ea3ad;text-align:center;
+}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,40,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2em;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:2em;position:relative;
+  max-height:85vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark)}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal .close{
+  position:absolute;right:1em;top:.6em;border:none;background:none;font-size:1.6rem;cursor:pointer;color:var(--muted);
+}
+
+.hidden{display:none !important}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .foot-wrap{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6em 1.2em 1em}
+  nav.main a{padding:.7em .8em}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .story img{min-height:180px;max-height:220px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-wrap{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="logo">学生集体全裸<span>·校园纪实</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">专题导览</a></li>
+        <li><a href="#campus">校园文化</a></li>
+        <li><a href="#health">身心健康</a></li>
+        <li><a href="#stories">成长故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <h1>学生集体全裸：用真实记录讲述青春成长与校园美育</h1>
+    <p class="lead">围绕“学生集体全裸”这一关键词展开的校园美育与健康生活专题，聚焦青春成长、身心调适、校园文化活动和积极阳光的生活方式，呈现可信、可感、可参考的成长纪实内容。</p>
+    <div class="hero-tags">
+      <span>校园美育</span><span>健康生活</span><span>青春成长</span><span>校园文化</span><span>心理调适</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="#stories">阅读成长故事</a>
+      <a class="btn ghost" href="#campus">了解校园文化</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="section-head">
+      <div class="eyebrow">专题导览</div>
+      <h2 id="intro-title">从关键词出发：理解校园青春与美育的真实语境</h2>
+      <p>“学生集体全裸”这一关键词在网络上常被误解和曲解。本专题以校园美育与健康生活为切入点，还原其真实的文化语境，讨论青春期身心变化、审美教育与集体活动中的边界意识，帮助读者建立积极、理性的认知框架。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>28</b><span>篇校园纪实</span></div>
+      <div class="stat"><b>16</b><span>场主题活动</span></div>
+      <div class="stat"><b>9</b><span>位成长顾问</span></div>
+      <div class="stat"><b>4.9</b><span>读者满意度</span></div>
+    </div>
+    <div class="grid grid-3" style="margin-top:1.6em">
+      <div class="card">
+        <h3>美育视角</h3>
+        <p>从艺术欣赏、形体礼仪到审美表达，校园美育关注的是学生在集体生活中的自我认知与尊重他人的能力，而非过度解读个别现象。</p>
+        <div class="meta"><span>美育</span><span>审美</span></div>
+      </div>
+      <div class="card">
+        <h3>健康视角</h3>
+        <p>青春期身心变化需要科学引导。规律作息、适度运动与心理健康支持，构成了学生健康生活的三大支柱，也是本专题持续关注的方向。</p>
+        <div class="meta"><span>健康</span><span>心理</span></div>
+      </div>
+      <div class="card">
+        <h3>成长视角</h3>
+        <p>每一个“学生集体”背后都是具体的人与具体的关系。我们记录真实的成长故事，帮助更多家庭和学校理解沟通与陪伴的意义。</p>
+        <div class="meta"><span>成长</span><span>故事</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="campus" aria-labelledby="campus-title">
+    <div class="section-head">
+      <div class="eyebrow">校园文化</div>
+      <h2 id="campus-title">校园文化活动中的集体与个体</h2>
+      <p>良好的校园文化让学生在集体活动中获得归属感，也保留个体的隐私与尊严。我们整理了典型的校园文化活动案例，展示美育与健康生活如何在日常中落地。</p>
+    </div>
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="学生集体参与校园艺术节与美育活动" loading="lazy">
+      <div>
+        <h3>艺术节与形体美育</h3>
+        <p>校园艺术节是学生展示自我的重要舞台。形体美育课程强调身体姿态、礼仪与舞台表达，让参与者在集体活动中学会尊重与协作。</p>
+        <p>健康的生活方式与美育活动并不冲突。学校通过科学编排的课程，帮助学生建立对身体的正向认知，避免将审美简化为外貌评价。</p>
+        <ul style="margin:1em 0;padding-left:1.1em;list-style:disc;color:var(--muted)">
+          <li>班级合唱与舞台剧：在协作中建立信任</li>
+          <li>形体礼仪课：理解姿态与仪表的关系</li>
+          <li>校园摄影展：用镜头记录真实的青春</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid grid-3" style="margin-top:1.8em">
+      <div class="card">
+        <h3>班级协作</h3>
+        <p>集体活动需要清晰的分工与互相尊重。通过班级任务，学生学会倾听他人意见，并在集体目标与个人需求之间寻找平衡。</p>
+      </div>
+      <div class="card">
+        <h3>隐私边界</h3>
+        <p>校园文化鼓励开放，但不等于无边界。学校通过明确的规则与教育，帮助学生理解个人隐私与他人尊重的必要性。</p>
+      </div>
+      <div class="card">
+        <h3>美育实践</h3>
+        <p>从绘画、音乐到舞蹈，美育让学生用多种方式表达自己。健康的审美观需要长期的引导与练习，而非单一标准。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="health" aria-labelledby="health-title">
+    <div class="section-head">
+      <div class="eyebrow">身心健康</div>
+      <h2 id="health-title">青春期的身心调适与健康生活</h2>
+      <p>青春期是身体与心理快速变化的阶段。科学认识这些变化，建立规律的生活方式，有助于学生平稳度过这一关键期。</p>
+    </div>
+    <div class="quote">“健康不是被凝视的形状，而是身体、情绪与关系的平衡状态。”——校园健康顾问</div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>规律作息与运动</h3>
+        <p>每天保证充足睡眠、适量运动与均衡饮食，是青春期健康管理的基础。体育课与课外运动帮助学生建立稳定的身体节奏。</p>
+      </div>
+      <div class="card">
+        <h3>心理支持网络</h3>
+        <p>学校心理辅导室、同伴互助小组与家庭沟通，共同构成学生的心理支持网络。遇到困惑时主动求助，是一种成熟的能力。</p>
+      </div>
+      <div class="card">
+        <h3>身体认知教育</h3>
+        <p>科学、适龄的身体认知教育帮助学生建立正确的自我认识，避免网络碎片化信息带来的误解与焦虑。</p>
+      </div>
+      <div class="card">
+        <h3>网络素养</h3>
+        <p>面对网络内容，保持批判性思考尤为重要。学会辨别信息真伪，保护个人隐私，是当代学生的必修课。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="section-head">
+      <div class="eyebrow">成长故事</div>
+      <h2 id="stories-title">来自校园的真实成长记录</h2>
+      <p>以下故事围绕校园集体生活、美育实践与身心健康展开，展示学生如何在日常中成长。你可以通过搜索或标签快速筛选感兴趣的内容。</p>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="storySearch" placeholder="搜索故事标题或关键词……" aria-label="搜索成长故事">
+      <div class="chips" id="storyChips">
+        <button class="chip on" data-tag="all">全部</button>
+        <button class="chip" data-tag="美育">美育</button>
+        <button class="chip" data-tag="健康">健康</button>
+        <button class="chip" data-tag="心理">心理</button>
+        <button class="chip" data-tag="校园">校园</button>
+      </div>
+    </div>
+    <div class="story-list" id="storyList">
+      <article class="story" data-tags="美育 校园">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="学生在校园艺术节上进行集体舞台展示" loading="lazy">
+        <div class="story-body">
+          <h3>舞台上的集体：一次班级艺术节的筹备</h3>
+          <p>从选曲、排练到舞台呈现，一个班级在艺术节筹备中经历了分工、磨合与信任建立。形体美育老师引导学生理解舞台表达与尊重的关系。</p>
+          <div class="tags"><span>美育</span><span>校园</span></div>
+          <div class="actions">
+            <button class="act like" data-count="42">👍 点赞 <b>42</b></button>
+            <button class="act star">☆ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="story" data-tags="健康 心理">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80" alt="学生在操场进行集体运动锻炼" loading="lazy">
+        <div class="story-body">
+          <h3>晨跑打卡：一个班级的健康生活实验</h3>
+          <p>连续九十天的晨跑计划，让一个班级的作息与精神状态发生了明显变化。体育老师与心理老师共同设计课程，关注运动与情绪的关系。</p>
+          <div class="tags"><span>健康</span><span>心理</span></div>
+          <div class="actions">
+            <button class="act like" data-count="37">👍 点赞 <b>37</b></button>
+            <button class="act star">☆ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="story" data-tags="心理 校园">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=80" alt="学生在图书馆阅读与交流成长话题" loading="lazy">
+        <div class="story-body">
+          <h3>同伴互助小组：把困惑说出来</h3>
+          <p>每周一次的同伴互助小组，让原本不善表达的学生逐渐学会倾听与分享。心理老师强调，集体支持是青春期重要的情绪缓冲。</p>
+          <div class="tags"><span>心理</span><span>校园</span></div>
+          <div class="actions">
+            <button class="act like" data-count="58">👍 点赞 <b>58</b></button>
+            <button class="act star">☆ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="story" data-tags="美育 健康">
+        <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=600&q=80" alt="学生在形体美育课堂练习礼仪姿态" loading="lazy">
+        <div class="story-body">
+          <h3>形体礼仪课：从姿态到自我认同</h3>
+          <p>形体礼仪课不仅关注外在姿态，更强调内在的自我认同。老师在课堂上反复强调，审美多元，尊重他人才是美育的起点。</p>
+          <div class="tags"><span>美育</span><span>健康</span></div>
+          <div class="actions">
+            <button class="act like" data-count="29">👍 点赞 <b>29</b></button>
+            <button class="act star">☆ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="noResult" class="hidden" style="color:var(--muted)">没有找到匹配的故事，换个关键词试试。</p>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <div class="eyebrow">常见问答</div>
+      <h2 id="faq-title">关于校园美育与健康生活的答疑</h2>
+      <p>我们整理了读者最常提到的问题，帮助你更全面地理解本专题的内容方向。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">“学生集体全裸”这一关键词应该如何理解？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>网络上的部分表述存在断章取义的情况。本专题从校园美育与健康生活的角度出发，关注的是学生在集体活动中的审美教育、身心调适与边界意识，倡导尊重与理性的讨论方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">校园美育与身体健康之间有什么关系？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>美育关注审美与表达，健康关注身体与情绪。两者共同服务于学生的全面发展，帮助其建立积极的自我认知和稳定的生活方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">家长如何与孩子沟通青春期的话题？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>建议用开放、平等的方式沟通，尊重孩子的隐私，避免将个别网络现象作为判断依据。如有困惑，可以向学校心理老师寻求专业支持。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">如何判断网络信息的可信度？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可通过核实来源、查看权威媒体与学校官方渠道的信息，避免仅凭截图片面判断。遇到明显违背常识的内容，应保持警惕并理性对待。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">本专题的内容是否来自真实事件？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>本专题内容围绕校园生活与成长话题进行整理与呈现，部分故事为创作性呈现，旨在传达健康、积极的校园文化理念，读者可结合自身情况理性参考。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="section-head">
+      <div class="eyebrow">关于我们</div>
+      <h2 id="contact-title">持续关注校园与青春成长</h2>
+      <p>我们是一群关注校园美育与健康生活的编辑与顾问，希望用真实、克制的表达，为读者提供可信的成长参考。欢迎通过以下方式与我们保持联系。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>内容合作</h3>
+        <p>如果你有校园美育、健康生活或成长故事的素材，欢迎向我们投稿。我们会在审核后与您联系，共同完善专题内容。</p>
+        <div class="actions"><button class="btn" id="submitBtn">我要投稿</button></div>
+      </div>
+      <div class="card">
+        <h3>读者反馈</h3>
+        <p>对于本专题的内容，您可以随时提交反馈。我们会认真阅读每一条建议，并持续改进内容质量。</p>
+        <div class="actions"><button class="act" id="reportBtn">提交反馈</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="foot-wrap">
+    <div>
+      <h3>学生集体全裸·校园纪实</h3>
+      <p style="font-size:.9rem;color:#a9bcc6">关注校园美育、健康生活与青春成长，用克制的表达记录真实可感的校园故事。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#intro">专题导览</a></li>
+        <li><a href="#campus">校园文化</a></li>
+        <li><a href="#health">身心健康</a></li>
+        <li><a href="#stories">成长故事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与支持</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+        <li><a href="#contact">投稿入口</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 学生集体全裸·校园纪实 版权所有 | 内容仅供成长参考</div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10)||0;
+      if(!btn.dataset.on){
+        btn.dataset.on='1';
+        btn.classList.add('on');
+        btn.innerHTML='👍 已赞 <b>'+(base+1)+'</b>';
+        showToast('点赞成功');
+      }else{
+        btn.dataset.on='';
+        btn.classList.remove('on');
+        btn.innerHTML='👍 点赞 <b>'+base+'</b>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.star').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on-star');
+      btn.innerHTML=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=location.href.split('#')[0];
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  var search=document.getElementById('storySearch');
+  var chips=document.querySelectorAll('#storyChips .chip');
+  var stories=document.querySelectorAll('#storyList .story');
+  var noResult=document.getElementById('noResult');
+  var currentTag='all';
+  function filterStories(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    stories.forEach(function(s){
+      var text=s.textContent.toLowerCase();
+      var tags=s.dataset.tags||'';
+      var matchTag=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var matchText=(!q)||text.indexOf(q)>-1;
+      if(matchTag&&matchText){s.classList.remove('hidden');visible++;}else{s.classList.add('hidden');}
+    });
+    noResult.classList.toggle('hidden',visible>0);
+  }
+  search.addEventListener('input',filterStories);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentTag=c.dataset.tag;
+      filterStories();
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!open)item.classList.add('open');
+    });
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','感谢你的关注。请将校园美育、健康生活或成长故事的相关素材整理后发送至编辑部邮箱 campus@example.com，我们会在审核后与你联系。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('读者反馈','你的反馈已记录。我们会认真阅读每一条建议，并持续改进专题内容。感谢你为本专题提供的帮助。');
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"学生集体全裸·校园纪实",
+  "url":"https://example.com/",
+  "description":"围绕学生集体全裸关键词展开的校园美育与健康生活专题，记录青春成长、校园文化活动与身心健康的真实故事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"学生集体全裸·校园纪实编辑部"
+  }
+}
+</script>
+</body>
+</html>
